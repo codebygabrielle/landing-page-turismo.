@@ -1,0 +1,305 @@
+/* ===== Reset e base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2a37;
+  line-height: 1.6;
+  background-color: #f7f9fb;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #0b4f6c;
+  margin-bottom: 10px;
+}
+
+section {
+  padding: 80px 8%;
+}
+
+.secao-descricao {
+  text-align: center;
+  color: #5b6b7a;
+  margin-bottom: 40px;
+}
+
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: rgba(11, 79, 108, 0.9);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #ffc857;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+}
+
+.menu a {
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #ffc857;
+}
+
+/* ===== Hero ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  background-color: #0b4f6c;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-conteudo {
+  max-width: 700px;
+}
+
+.hero-subtitulo {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #ffc857;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin-bottom: 30px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #ffc857;
+  color: #1f2a37;
+  font-weight: 700;
+  border-radius: 30px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.botao:hover {
+  background-color: #ffb627;
+  transform: translateY(-3px);
+}
+
+/* ===== Destinos ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-imagem {
+  height: 200px;
+  background-color: #7fb7be;
+  background-size: cover;
+  background-position: center;
+}
+
+.img-lagoa { background-image: url("img/lagoa.jpg"); }
+.img-joaquina { background-image: url("img/joaquina.jpg"); background-position: center bottom; }
+.img-santo-antonio { background-image: url("img/santo-antonio.jpg"); }
+.img-ponte { background-image: url("img/ponte.jpg"); background-position: center top; }
+
+.card-texto {
+  padding: 20px;
+}
+
+.card-texto h3 {
+  color: #0b4f6c;
+  margin-bottom: 8px;
+}
+
+.card-texto p {
+  color: #5b6b7a;
+  font-size: 0.95rem;
+}
+
+/* ===== Sobre ===== */
+.sobre {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  background-color: #ffffff;
+}
+
+.sobre-imagem {
+  flex: 1;
+  min-height: 380px;
+  border-radius: 12px;
+  background-color: #7fb7be;
+  background-image: url("img/sobre.jpg");
+  background-size: cover;
+  background-position: right center;
+}
+
+.sobre-texto {
+  flex: 1;
+}
+
+.sobre-texto h2 {
+  text-align: left;
+}
+
+.sobre-texto p {
+  color: #5b6b7a;
+  margin-bottom: 20px;
+}
+
+.lista-destaques li {
+  padding-left: 28px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.lista-destaques li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #ffb627;
+  font-weight: 700;
+}
+
+/* ===== Dicas ===== */
+.dicas h2 {
+  margin-bottom: 40px;
+}
+
+.dicas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.dica {
+  padding: 30px;
+  border-left: 5px solid #ffc857;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.dica h3 {
+  color: #0b4f6c;
+  margin-bottom: 10px;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  background-color: #0b4f6c;
+  color: #d9e6ec;
+  text-align: center;
+  padding: 50px 8%;
+}
+
+.rodape .logo {
+  margin-bottom: 15px;
+}
+
+.rodape address {
+  font-style: normal;
+  margin-bottom: 20px;
+}
+
+.copyright {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 5%;
+  }
+
+  .menu {
+    gap: 18px;
+    font-size: 0.9rem;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+  section {
+    padding: 60px 5%;
+  }
+
+  .sobre {
+    flex-direction: column;
+  }
+
+  .sobre-imagem {
+    width: 100%;
+    min-height: 250px;
+  }
+
+  .sobre-texto h2 {
+    text-align: center;
+  }
+}
