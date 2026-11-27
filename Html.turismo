@@ -1,1 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descubra Floripa | Turismo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <header class="cabecalho">
+    <a href="#inicio" class="logo">Descubra<span>Floripa</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#dicas">Dicas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <div class="hero-conteudo">
+        <p class="hero-subtitulo">Santa Catarina, Brasil</p>
+        <h1>A Ilha da Magia espera por você</h1>
+        <p>Praias de águas cristalinas, lagoas, trilhas e uma cultura açoriana cheia de história.</p>
+        <a href="#destinos" class="botao">Ver destinos</a>
+      </div>
+    </section>
+
+    <section id="destinos" class="destinos">
+      <h2>Destinos imperdíveis</h2>
+      <p class="secao-descricao">Conheça alguns dos lugares mais amados da ilha.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-imagem img-lagoa"></div>
+          <div class="card-texto">
+            <h3>Lagoa da Conceição</h3>
+            <p>Coração boêmio da ilha, com restaurantes, bares e esportes aquáticos às margens da lagoa.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-imagem img-joaquina"></div>
+          <div class="card-texto">
+            <h3>Praia da Joaquina</h3>
+            <p>Famosa pelas ondas para o surfe e pelas dunas, onde é possível praticar sandboard.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-imagem img-santo-antonio"></div>
+          <div class="card-texto">
+            <h3>Santo Antônio de Lisboa</h3>
+            <p>Vila de herança açoriana com casarios coloniais, ostras frescas e um pôr do sol inesquecível.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-imagem img-ponte"></div>
+          <div class="card-texto">
+            <h3>Ponte Hercílio Luz</h3>
+            <p>Cartão-postal da cidade, inaugurada em 1926, liga a ilha ao continente e brilha iluminada à noite.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <div class="sobre-imagem"></div>
+      <div class="sobre-texto">
+        <h2>Por que visitar Floripa?</h2>
+        <p>Com dezenas de praias espalhadas pela ilha, Florianópolis combina natureza preservada com a estrutura de uma capital. Dá para surfar de manhã, fazer uma trilha à tarde e terminar o dia com frutos do mar à beira-mar.</p>
+        <ul class="lista-destaques">
+          <li>Praias para todos os estilos</li>
+          <li>Gastronomia baseada em frutos do mar</li>
+          <li>Trilhas com vistas incríveis</li>
+          <li>Cultura e arquitetura açoriana</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dicas" class="dicas">
+      <h2>Dicas de viagem</h2>
+      <div class="dicas-grid">
+        <article class="dica">
+          <h3>Melhor época</h3>
+          <p>De dezembro a março para curtir praia; de abril a junho para pegar menos movimento.</p>
+        </article>
+        <article class="dica">
+          <h3>Como se locomover</h3>
+          <p>Alugar um carro facilita o acesso às praias mais afastadas do centro.</p>
+        </article>
+        <article class="dica">
+          <h3>O que provar</h3>
+          <p>Não deixe de experimentar as ostras e a sequência de camarão.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contato" class="rodape">
+    <p class="logo">Descubra<span>Floripa</span></p>
+    <address>
+      <p>contato@descubrafloripa.com.br</p>
+      <p>Florianópolis, SC</p>
+    </address>
+    <p class="copyright">&copy; 2026 Descubra Floripa. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
